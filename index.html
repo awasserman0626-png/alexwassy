@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alexander Wasserman · Photographer · Director · Editor</title>
+  <meta name="description" content="Alexander Wasserman is a photographer, director, and editor. Fine-art photography prints alongside cinematic film work." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="welcome-page">
+
+  <div class="grain" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <!-- Viewfinder cursor -->
+  <div class="vf" id="vf">
+    <span class="vf__corner tl"></span><span class="vf__corner tr"></span>
+    <span class="vf__corner bl"></span><span class="vf__corner br"></span>
+  </div>
+  <div class="vf-dot" id="vfDot"></div>
+  <div class="vf-label" id="vfLabel"></div>
+
+  <div class="curtain" id="curtain"></div>
+
+  <!-- ── WELCOME ── -->
+  <section class="welcome">
+    <div class="welcome__bg">
+      <img src="https://images.squarespace-cdn.com/content/v1/66e8db7841689d29b4101437/1726862085344-4GYO9FJPXF1OXIL8VY3S/003403350003.jpg?format=2500w" alt="" />
+    </div>
+    <div class="welcome__scrim"></div>
+
+    <div class="welcome__inner">
+      <p class="eyebrow welcome__eyebrow">A Visual Studio · Est. 2020 · New York City</p>
+      <h1 class="welcome__title">
+        ALEXANDER<br />WASSERMAN
+        <span class="serif">photographer · director · editor</span>
+      </h1>
+
+      <button class="enter-btn" id="enterBtn" data-cursor="enter">
+        <span class="enter-btn__ring"></span>
+        <span>Enter</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ── ENTER MENU ── -->
+  <nav class="enter-menu" id="enterMenu" aria-label="Sections">
+    <a href="#" class="enter-menu__close" id="menuClose" data-cursor="close">✕ Close</a>
+
+    <a href="prints.html" class="enter-menu__row" data-nav>
+      <span class="num">01</span>
+      <h2>Photography</h2>
+      <span class="arrow">→</span>
+    </a>
+    <a href="film.html" class="enter-menu__row" data-nav>
+      <span class="num">02</span>
+      <h2>Editing&nbsp;&amp;&nbsp;Directing</h2>
+      <span class="arrow">→</span>
+    </a>
+    <a href="work.html" class="enter-menu__row" data-nav>
+      <span class="num">03</span>
+      <h2>Work With Me</h2>
+      <span class="arrow">→</span>
+    </a>
+    <a href="contact.html" class="enter-menu__row" data-nav>
+      <span class="num">04</span>
+      <h2>Contact</h2>
+      <span class="arrow">→</span>
+    </a>
+  </nav>
+
+  <!-- ── EMAIL COLLECTOR POPUP (appears after Enter) ── -->
+  <div class="email-pop" id="emailPop" role="dialog" aria-modal="true" aria-label="Join the mailing list">
+    <div class="email-pop__backdrop" id="emailPopBackdrop"></div>
+    <div class="email-pop__card">
+      <button class="email-pop__close" id="emailPopClose" data-cursor="close" aria-label="Close">✕</button>
+      <span class="email-pop__bar"></span>
+      <p class="eyebrow">Stay in Frame</p>
+      <h2 class="email-pop__title">Join the <span class="serif">List</span></h2>
+      <p class="email-pop__desc">New print drops, film releases, and the occasional dispatch from the road. No noise, just the work.</p>
+      <form class="email-pop__form" id="emailForm" action="https://formspree.io/f/YOUR_FORMSPREE_ID" method="POST">
+        <div class="form-group">
+          <label for="popEmail">Email</label>
+          <input type="email" id="popEmail" name="email" placeholder="you@email.com" required />
+        </div>
+        <button type="submit" class="submit-btn" data-cursor="send">Subscribe</button>
+      </form>
+      <button class="email-pop__skip" id="emailPopSkip" data-cursor="close">No thanks, just browsing</button>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@latest/dist/lenis.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

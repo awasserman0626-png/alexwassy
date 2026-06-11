@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Directing &amp; Editing · Alexander Wasserman</title>
+  <meta name="description" content="Directing and editing work by Alexander Wasserman, spanning films, music videos, brand content, and the stage." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="film">
+
+  <div class="grain" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+  <div class="vf" id="vf"><span class="vf__corner tl"></span><span class="vf__corner tr"></span><span class="vf__corner bl"></span><span class="vf__corner br"></span></div>
+  <div class="vf-dot" id="vfDot"></div>
+  <div class="vf-label" id="vfLabel"></div>
+  <div class="curtain" id="curtain"></div>
+
+  <header class="topbar">
+    <a href="index.html" class="topbar__logo" data-nav><span class="dot"></span>AW</a>
+    <nav class="topbar__nav">
+      <a href="prints.html"  class="topbar__link" data-nav>Photography</a>
+      <a href="film.html"    class="topbar__link active" data-nav>Directing &amp; Editing</a>
+      <a href="work.html"    class="topbar__link" data-nav>Work With Me</a>
+      <a href="contact.html" class="topbar__link" data-nav>Contact</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+  </header>
+
+  <nav class="m-menu" id="mMenu" aria-label="Mobile">
+    <a href="prints.html"  data-nav><span class="num">01</span>Photography</a>
+    <a href="film.html"    data-nav><span class="num">02</span>Directing</a>
+    <a href="work.html"    data-nav><span class="num">03</span>Work</a>
+    <a href="contact.html" data-nav><span class="num">04</span>Contact</a>
+  </nav>
+
+  <!-- HERO -->
+  <section class="page-hero">
+    <div class="page-hero__media">
+      <img src="https://images.squarespace-cdn.com/content/v1/66e8db7841689d29b4101437/1726862085344-4GYO9FJPXF1OXIL8VY3S/003403350003.jpg?format=2500w" alt="" />
+    </div>
+    <div class="page-hero__scrim"></div>
+    <div class="container page-hero__inner">
+      <p class="page-hero__year credit">02 · Motion · Direction &amp; Edit</p>
+      <h1 class="page-hero__title">Directing <span class="serif">&amp; Editing</span></h1>
+      <p class="page-hero__sub">From the first frame to the final color, I shape narrative films, music videos, brand stories, and stage pieces. The goal is simple: work that earns its runtime.</p>
+    </div>
+    <div class="scroll-cue">Scroll</div>
+  </section>
+
+  <!-- SHOWREEL -->
+  <section class="section">
+    <div class="container container--wide">
+      <div class="big-head">
+        <span class="idx">( Showreel 2026 )</span>
+        <h2>Featured Work</h2>
+      </div>
+      <div class="reel" data-cursor="play">
+        <img src="https://images.squarespace-cdn.com/content/v1/66e8db7841689d29b4101437/1726862085344-4GYO9FJPXF1OXIL8VY3S/003403350003.jpg?format=1500w" alt="" />
+        <div class="reel__play">▶</div>
+        <span class="reel__tag credit">Reel · 01:48</span>
+        <!-- Replace with:
+        <iframe src="https://player.vimeo.com/video/YOUR_ID?title=0&byline=0&portrait=0" allow="autoplay; fullscreen" allowfullscreen></iframe>
+        -->
+      </div>
+    </div>
+  </section>
+
+  <!-- TITLE CARD (TASTE-style) -->
+  <section class="section" style="padding-top:0;">
+    <div class="container container--wide">
+      <div class="title-card" data-cursor="view">
+        <img src="https://images.squarespace-cdn.com/content/v1/66e8db7841689d29b4101437/2731ec45-db58-4078-a7e4-7380c39625d7/Pacchanta+Ausangate+Mountain.jpg?format=2500w" alt="" />
+        <div class="title-card__overlay">
+          <div class="title-card__credits credit">
+            <div><span class="role">Director</span> A. Wasserman</div>
+            <div><span class="role">Camera</span> A. Wasserman</div>
+          </div>
+          <div class="title-card__name">Ausangate</div>
+          <p class="title-card__presents credit">A Short Documentary · 2025</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SELECTED WORK GRID -->
+  <section class="section" style="padding-top:0;">
+    <div class="container container--wide">
+      <div class="big-head">
+        <span class="idx">( Selected )</span>
+        <h2>Recent</h2>
+      </div>
+      <div class="work-grid">
+        <a class="work-item" href="#" data-cursor="view">
+          <img src="https://images.squarespace-cdn.com/content/v1/66e8db7841689d29b4101437/91ae8f5f-d21d-4799-b02a-7963ae477c82/Beautiful+Indigenous+Ladies.jpg?format=1000w" alt="" />
+          <div class="work-item__cap"><h4>Harlem Stage</h4><p>Director · 2026</p></div>
+        </a>
+        <a class="work-item" href="#" data-cursor="view">
+          <img src="https://images.squarespace-cdn.com/content/v1/66e8db7841689d29b4101437/1726537649125-0Z9H7Y1LB5L3D0KHCV2M/8392ECBB-6DEF-4A4F-84BB-A56CD3C3D707.JPG?format=1000w" alt="" />
+          <div class="work-item__cap"><h4>Rural Peru</h4><p>Documentary · Edit</p></div>
+        </a>
+        <a class="work-item" href="#" data-cursor="view">
+          <img src="https://images.squarespace-cdn.com/content/v1/66e8db7841689d29b4101437/1726808217412-1PATYYK4UKBSSEYEOXWR/000011280025.jpg?format=1000w" alt="" />
+          <div class="work-item__cap"><h4>Analog Series</h4><p>Music Video · Edit</p></div>
+        </a>
+        <a class="work-item" href="#" data-cursor="view">
+          <img src="https://images.squarespace-cdn.com/content/v1/66e8db7841689d29b4101437/f85bb51f-e96d-427c-8627-3d0a36cc819f/Indigenous+Lady+-+Rural+Peru.jpg?format=1000w" alt="" />
+          <div class="work-item__cap"><h4>Portrait Study</h4><p>Brand Film · Color</p></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer__left">
+      <span class="footer__logo">ALEXANDER WASSERMAN</span>
+      <a href="https://instagram.com/alexwassy" target="_blank" rel="noopener" class="footer__ig" aria-label="Instagram" data-cursor="open">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+          <circle cx="12" cy="12" r="4"></circle>
+          <circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"></circle>
+        </svg>
+      </a>
+    </div>
+    <a href="work.html" class="footer__cta" data-nav data-cursor="link">Have a Project? <span>Work With Me →</span></a>
+    <span class="footer__copy">© <span id="yr"></span> Alexander Wasserman</span>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@latest/dist/lenis.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

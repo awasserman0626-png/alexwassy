@@ -1,0 +1,56 @@
+[
+  {
+    "id": "ananiso-rural-peru",
+    "name": "Ananiso, Rural Peru",
+    "price": 110.00,
+    "url": "/products.json",
+    "description": "Archival giclée print on 310gsm cotton rag.",
+    "image": "https://images.squarespace-cdn.com/content/v1/66e8db7841689d29b4101437/1726807677893-IS50WHVDKJYLMAE0KG88/Ananiso-%2BRural%2BPeru%2BPrint%2B2.jpg?format=500w",
+    "categories": ["prints"]
+  },
+  {
+    "id": "beautiful-indigenous-ladies",
+    "name": "Beautiful Indigenous Ladies",
+    "price": 95.00,
+    "url": "/products.json",
+    "description": "Archival giclée print on 310gsm cotton rag.",
+    "image": "https://images.squarespace-cdn.com/content/v1/66e8db7841689d29b4101437/91ae8f5f-d21d-4799-b02a-7963ae477c82/Beautiful+Indigenous+Ladies.jpg?format=500w",
+    "categories": ["prints"]
+  },
+  {
+    "id": "indigenous-lady-rural-peru",
+    "name": "Indigenous Lady, Rural Peru",
+    "price": 95.00,
+    "url": "/products.json",
+    "description": "Archival giclée print on 310gsm cotton rag.",
+    "image": "https://images.squarespace-cdn.com/content/v1/66e8db7841689d29b4101437/f85bb51f-e96d-427c-8627-3d0a36cc819f/Indigenous+Lady+-+Rural+Peru.jpg?format=500w",
+    "categories": ["prints"]
+  },
+  {
+    "id": "pacchanta-ausangate",
+    "name": "Pacchanta · Ausangate",
+    "price": 110.00,
+    "url": "/products.json",
+    "description": "Archival giclée print on 310gsm cotton rag.",
+    "image": "https://images.squarespace-cdn.com/content/v1/66e8db7841689d29b4101437/2731ec45-db58-4078-a7e4-7380c39625d7/Pacchanta+Ausangate+Mountain.jpg?format=500w",
+    "categories": ["prints"]
+  },
+  {
+    "id": "film-no-1",
+    "name": "Film No. 1",
+    "price": 85.00,
+    "url": "/products.json",
+    "description": "Archival giclée print on 310gsm cotton rag.",
+    "image": "https://images.squarespace-cdn.com/content/v1/66e8db7841689d29b4101437/1726808217412-1PATYYK4UKBSSEYEOXWR/000011280025.jpg?format=500w",
+    "categories": ["prints"]
+  },
+  {
+    "id": "film-no-2",
+    "name": "Film No. 2",
+    "price": 85.00,
+    "url": "/products.json",
+    "description": "Archival giclée print on 310gsm cotton rag.",
+    "image": "https://images.squarespace-cdn.com/content/v1/66e8db7841689d29b4101437/1b982d80-f839-471e-8cd4-7be14b961f55/000099520008.jpg?format=500w",
+    "categories": ["prints"]
+  }
+]
